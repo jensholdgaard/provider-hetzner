@@ -17,6 +17,6 @@ metadata:
       for instructions.      
 spec:
   controller:
-    image: ghcr.io/miaits/provider-hetzner
+    image: ghcr.io/jensholdgaard/provider-hetzner
   capabilities:
     - SafeStart
